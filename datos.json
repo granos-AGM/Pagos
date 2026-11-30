@@ -4606,6 +4606,29 @@
       "observaciones": "",
       "estado": "pendiente",
       "horaCarga": "12:35"
+    },
+    {
+      "id": "1796054482005",
+      "remitente": "Maria Luz",
+      "fecha": "2026-12-01",
+      "items": [
+        {
+          "detalle": "GOODAPPS",
+          "monto": "757.873,54",
+          "formas": [
+            "E-Cheque"
+          ],
+          "plazo": "AL DIA",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "13:01"
     }
   ],
   "remitentesLista": [
