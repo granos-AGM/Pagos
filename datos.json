@@ -4652,6 +4652,29 @@
       "observaciones": "",
       "estado": "pendiente",
       "horaCarga": "15:16"
+    },
+    {
+      "id": "1796062643146",
+      "remitente": "Alex",
+      "fecha": "2026-11-30",
+      "items": [
+        {
+          "detalle": "TRANSPORTE LOS JOAQUINES",
+          "monto": "2.400.000",
+          "formas": [
+            "Cheque Físico"
+          ],
+          "plazo": "30FF",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": "107"
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "03:17 p.m."
     }
   ],
   "remitentesLista": [
