@@ -4629,6 +4629,29 @@
       "observaciones": "",
       "estado": "pendiente",
       "horaCarga": "13:01"
+    },
+    {
+      "id": "1796062599494",
+      "remitente": "Maria Luz",
+      "fecha": "2026-12-01",
+      "items": [
+        {
+          "detalle": "BABALFI DIEGO",
+          "monto": "360.984",
+          "formas": [
+            "E-Cheque"
+          ],
+          "plazo": "30 DIAS",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "15:16"
     }
   ],
   "remitentesLista": [
