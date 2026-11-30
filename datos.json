@@ -4582,6 +4582,29 @@
       "observaciones": "",
       "estado": "pendiente",
       "horaCarga": "12:29"
+    },
+    {
+      "id": "1796052900020",
+      "remitente": "Maria Luz",
+      "fecha": "2026-12-01",
+      "items": [
+        {
+          "detalle": "PRENNA COMBUSTIBLES",
+          "monto": "3.578.441,46",
+          "formas": [
+            "E-Cheque"
+          ],
+          "plazo": "30 DIAS FF",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "12:35"
     }
   ],
   "remitentesLista": [
