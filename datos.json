@@ -4676,30 +4676,6 @@
       "estado": "gestionado",
       "horaCarga": "03:17 p.m.",
       "fechaGestionadoIso": "2026-11-30T18:18:25.869Z"
-    },
-    {
-      "id": "1796064425143",
-      "remitente": "Maria Luz",
-      "fecha": "2026-12-01",
-      "items": [
-        {
-          "detalle": "Daniel Valinotti",
-          "monto": "35.800",
-          "formas": [
-            "E-Cheque",
-            "Efectivo / Otro"
-          ],
-          "plazo": "",
-          "cbu": "",
-          "vepPagador": "",
-          "vepContribuyente": "",
-          "linkPago": "",
-          "obsItem": ""
-        }
-      ],
-      "observaciones": "",
-      "estado": "pendiente",
-      "horaCarga": "15:47"
     }
   ],
   "remitentesLista": [
