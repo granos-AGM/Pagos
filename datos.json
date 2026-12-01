@@ -4774,6 +4774,29 @@
       "observaciones": "",
       "estado": "pendiente",
       "horaCarga": "09:26 a.m."
+    },
+    {
+      "id": "1796128023174",
+      "remitente": "Tomás",
+      "fecha": "2026-12-01",
+      "items": [
+        {
+          "detalle": "ALBA COMPAÑIA DE SEGUROS - FACTURA 544050",
+          "monto": "",
+          "formas": [
+            "E-Cheque"
+          ],
+          "plazo": "30 DIAS FF",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "09:27 a.m."
     }
   ],
   "remitentesLista": [
