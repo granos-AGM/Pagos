@@ -4751,6 +4751,29 @@
       "observaciones": "",
       "estado": "pendiente",
       "horaCarga": "09:24 a.m."
+    },
+    {
+      "id": "1796128000930",
+      "remitente": "Tomás",
+      "fecha": "2026-12-01",
+      "items": [
+        {
+          "detalle": "ALQUIMSA",
+          "monto": "",
+          "formas": [
+            "E-Cheque"
+          ],
+          "plazo": "30 DIAS FF",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "09:26 a.m."
     }
   ],
   "remitentesLista": [
