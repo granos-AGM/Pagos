@@ -5062,6 +5062,29 @@
       "observaciones": "Alias: oliva.stihl.mp\nCVU: 0000003100008258475395\nNombre: Damian Eduardo Perez",
       "estado": "pendiente",
       "horaCarga": "11:17 a.m."
+    },
+    {
+      "id": "1796137067572",
+      "remitente": "Santiago",
+      "fecha": "2026-12-01",
+      "items": [
+        {
+          "detalle": "BARTOLOME CERUTTI",
+          "monto": "",
+          "formas": [
+            "Transferencia / CBU"
+          ],
+          "plazo": "",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": "Pagar el saldo que figura en el sistema"
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "11:57"
     }
   ],
   "remitentesLista": [
