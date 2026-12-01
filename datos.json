@@ -4889,6 +4889,30 @@
       "observaciones": "",
       "estado": "pendiente",
       "horaCarga": "09:29 a.m."
+    },
+    {
+      "id": "1796128197908",
+      "remitente": "Tomás",
+      "fecha": "2026-12-01",
+      "items": [
+        {
+          "detalle": "TADEO GALBAÑO",
+          "monto": "",
+          "formas": [
+            "Cheque Físico",
+            "Efectivo / Otro"
+          ],
+          "plazo": "MITAD CHEQUES, MITAD EFECTIVO",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "09:29 a.m."
     }
   ],
   "remitentesLista": [
