@@ -5115,6 +5115,29 @@
       "estado": "gestionado",
       "horaCarga": "01:03 p.m.",
       "fechaGestionadoIso": "2026-12-01T16:12:11.753Z"
+    },
+    {
+      "id": "1796142404903",
+      "remitente": "Alex",
+      "fecha": "2026-12-01",
+      "items": [
+        {
+          "detalle": "QUILES ALBERTO OMAR",
+          "monto": "3.200.000",
+          "formas": [
+            "Cheque Físico"
+          ],
+          "plazo": "30 FF",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": "107"
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "01:26 p.m."
     }
   ],
   "remitentesLista": [
