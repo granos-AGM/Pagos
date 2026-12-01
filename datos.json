@@ -4797,6 +4797,29 @@
       "observaciones": "",
       "estado": "pendiente",
       "horaCarga": "09:27 a.m."
+    },
+    {
+      "id": "1796128079326",
+      "remitente": "Tomás",
+      "fecha": "2026-12-01",
+      "items": [
+        {
+          "detalle": "CASA ROSSA",
+          "monto": "",
+          "formas": [
+            "E-Cheque"
+          ],
+          "plazo": "30 DIAS FF",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "09:27 a.m."
     }
   ],
   "remitentesLista": [
