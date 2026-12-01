@@ -4728,6 +4728,29 @@
       "observaciones": "",
       "estado": "pendiente",
       "horaCarga": "09:24 a.m."
+    },
+    {
+      "id": "1796127872496",
+      "remitente": "Tomás",
+      "fecha": "2026-12-01",
+      "items": [
+        {
+          "detalle": "SAPORITI",
+          "monto": "",
+          "formas": [
+            "E-Cheque"
+          ],
+          "plazo": "30 DIAS FF",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "09:24 a.m."
     }
   ],
   "remitentesLista": [
