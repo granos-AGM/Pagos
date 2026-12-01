@@ -4914,6 +4914,29 @@
       "estado": "gestionado",
       "horaCarga": "09:29 a.m.",
       "fechaGestionadoIso": "2026-12-01T12:53:51.986Z"
+    },
+    {
+      "id": "1796129704004",
+      "remitente": "Alex",
+      "fecha": "2026-12-01",
+      "items": [
+        {
+          "detalle": "VITA VICTOR HUGO",
+          "monto": "1.087.800",
+          "formas": [
+            "Cheque Físico"
+          ],
+          "plazo": "30FF  -  107",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "EL PAGO VA A VILLA MARIA",
+      "estado": "pendiente",
+      "horaCarga": "09:55 a.m."
     }
   ],
   "remitentesLista": [
