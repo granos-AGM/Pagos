@@ -4843,6 +4843,29 @@
       "observaciones": "",
       "estado": "pendiente",
       "horaCarga": "09:28 a.m."
+    },
+    {
+      "id": "1796128152262",
+      "remitente": "Tomás",
+      "fecha": "2026-12-01",
+      "items": [
+        {
+          "detalle": "NELIO PIGNATTA - FACTURA 4146",
+          "monto": "",
+          "formas": [
+            "E-Cheque"
+          ],
+          "plazo": "30 DIAS FF",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "09:29 a.m."
     }
   ],
   "remitentesLista": [
