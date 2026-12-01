@@ -5015,6 +5015,29 @@
       "estado": "gestionado",
       "horaCarga": "10:25",
       "fechaGestionadoIso": "2026-12-01T13:41:22.250Z"
+    },
+    {
+      "id": "1796133102721",
+      "remitente": "Alex",
+      "fecha": "2026-12-01",
+      "items": [
+        {
+          "detalle": "HORIZONTE LOGISTICA",
+          "monto": "4.500.000",
+          "formas": [
+            "Cheque Físico"
+          ],
+          "plazo": "30 FF",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": "A"
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "10:51 a.m."
     }
   ],
   "remitentesLista": [
