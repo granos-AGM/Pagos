@@ -4939,6 +4939,29 @@
       "estado": "gestionado",
       "horaCarga": "09:55 a.m.",
       "fechaGestionadoIso": "2026-12-01T12:57:32.460Z"
+    },
+    {
+      "id": "1796130009407",
+      "remitente": "Alex",
+      "fecha": "2026-12-01",
+      "items": [
+        {
+          "detalle": "ZARAZAGA MILAGROS SOLEDAD",
+          "monto": "1.600.000",
+          "formas": [
+            "Cheque Físico"
+          ],
+          "plazo": "30 FF - 107",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "10:00 a.m."
     }
   ],
   "remitentesLista": [
