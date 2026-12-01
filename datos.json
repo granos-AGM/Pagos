@@ -4820,6 +4820,29 @@
       "observaciones": "",
       "estado": "pendiente",
       "horaCarga": "09:27 a.m."
+    },
+    {
+      "id": "1796128131390",
+      "remitente": "Tomás",
+      "fecha": "2026-12-01",
+      "items": [
+        {
+          "detalle": "FELIPE LISANDRO BOTTA - FACTURA 11765",
+          "monto": "",
+          "formas": [
+            "E-Cheque"
+          ],
+          "plazo": "30 DIAS FF",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "09:28 a.m."
     }
   ],
   "remitentesLista": [
