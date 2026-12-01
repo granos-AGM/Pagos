@@ -5060,8 +5060,9 @@
         }
       ],
       "observaciones": "Alias: oliva.stihl.mp\nCVU: 0000003100008258475395\nNombre: Damian Eduardo Perez",
-      "estado": "pendiente",
-      "horaCarga": "11:17 a.m."
+      "estado": "gestionado",
+      "horaCarga": "11:17 a.m.",
+      "fechaGestionadoIso": "2026-12-01T15:06:44.874Z"
     },
     {
       "id": "1796137067572",
