@@ -4705,6 +4705,29 @@
       "estado": "gestionado",
       "horaCarga": "15:47",
       "fechaGestionadoIso": "2026-12-01T12:10:11.708Z"
+    },
+    {
+      "id": "1796127861666",
+      "remitente": "Tomás",
+      "fecha": "2026-12-01",
+      "items": [
+        {
+          "detalle": "ATIME",
+          "monto": "",
+          "formas": [
+            "E-Cheque"
+          ],
+          "plazo": "45 DIAS FF",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "09:24 a.m."
     }
   ],
   "remitentesLista": [
