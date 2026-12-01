@@ -4989,6 +4989,30 @@
       "observaciones": "ESTE PAGO VA A VILLA MARIA",
       "estado": "pendiente",
       "horaCarga": "10:20 a.m."
+    },
+    {
+      "id": "1796131522537",
+      "remitente": "Maria Luz",
+      "fecha": "2026-12-01",
+      "items": [
+        {
+          "detalle": "AUMAX",
+          "monto": "4.884.528",
+          "formas": [
+            "E-Cheque",
+            "Cheque Físico"
+          ],
+          "plazo": "15 DIAS FF",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "10:25"
     }
   ],
   "remitentesLista": [
