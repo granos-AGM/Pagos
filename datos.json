@@ -4966,6 +4966,29 @@
       "observaciones": "",
       "estado": "pendiente",
       "horaCarga": "10:00 a.m."
+    },
+    {
+      "id": "1796131213354",
+      "remitente": "Alex",
+      "fecha": "2026-12-01",
+      "items": [
+        {
+          "detalle": "GONZALEZ RICARDO MIGUEL",
+          "monto": "1.600.000",
+          "formas": [
+            "Cheque Físico"
+          ],
+          "plazo": "30 FF - 107",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "ESTE PAGO VA A VILLA MARIA",
+      "estado": "pendiente",
+      "horaCarga": "10:20 a.m."
     }
   ],
   "remitentesLista": [
