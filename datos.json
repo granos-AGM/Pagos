@@ -5138,6 +5138,29 @@
       "observaciones": "",
       "estado": "pendiente",
       "horaCarga": "01:26 p.m."
+    },
+    {
+      "id": "1796238175638",
+      "remitente": "Tomás",
+      "fecha": "2026-12-02",
+      "items": [
+        {
+          "detalle": "INSUPLAGAS FUMIGACIONES S.R.L. - FACTURA 17758",
+          "monto": "402.554,37",
+          "formas": [
+            "Transferencia / CBU"
+          ],
+          "plazo": "",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "Banco Galicia - Cuenta Corriente  INSUPLAGAS FUMIGACIONES SRL \nCUIT: 30-71816335-4\nCBU: 0070332920000005471786 \nAlias: INSUPLAGAS",
+      "estado": "pendiente",
+      "horaCarga": "04:02 p.m."
     }
   ],
   "remitentesLista": [
