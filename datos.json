@@ -5159,8 +5159,9 @@
         }
       ],
       "observaciones": "Banco Galicia - Cuenta Corriente  INSUPLAGAS FUMIGACIONES SRL \nCUIT: 30-71816335-4\nCBU: 0070332920000005471786 \nAlias: INSUPLAGAS",
-      "estado": "pendiente",
-      "horaCarga": "04:02 p.m."
+      "estado": "gestionado",
+      "horaCarga": "04:02 p.m.",
+      "fechaGestionadoIso": "2026-12-02T19:08:03.724Z"
     }
   ],
   "remitentesLista": [
