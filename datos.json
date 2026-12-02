@@ -5162,6 +5162,29 @@
       "estado": "gestionado",
       "horaCarga": "04:02 p.m.",
       "fechaGestionadoIso": "2026-12-02T19:08:03.724Z"
+    },
+    {
+      "id": "1796241420361",
+      "remitente": "Tomás",
+      "fecha": "2026-12-02",
+      "items": [
+        {
+          "detalle": "APROMAX - FACTURA 06-7489",
+          "monto": "",
+          "formas": [
+            "E-Cheque"
+          ],
+          "plazo": "30 DIAS FF",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "fecha de factura: 27-11-2026",
+      "estado": "pendiente",
+      "horaCarga": "04:57 p.m."
     }
   ],
   "remitentesLista": [
