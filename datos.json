@@ -5542,6 +5542,29 @@
       "observaciones": "",
       "estado": "pendiente",
       "horaCarga": "09:30 a.m."
+    },
+    {
+      "id": "1796301076230",
+      "remitente": "Alex",
+      "fecha": "2026-12-03",
+      "items": [
+        {
+          "detalle": "PERALTA MARIANO GERMAN NARCI",
+          "monto": "1.400.000",
+          "formas": [
+            "Cheque Físico"
+          ],
+          "plazo": "30 FF - 107",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": "EL PAGO VA A LA OFICINA DE VILLA MARIA"
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "09:31 a.m."
     }
   ],
   "remitentesLista": [
