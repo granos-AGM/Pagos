@@ -5519,6 +5519,29 @@
       "observaciones": "",
       "estado": "pendiente",
       "horaCarga": "09:28 a.m."
+    },
+    {
+      "id": "1796301012210",
+      "remitente": "Tomás",
+      "fecha": "2026-12-03",
+      "items": [
+        {
+          "detalle": "VIOLA AGOSTINA - FACTURA 86",
+          "monto": "",
+          "formas": [
+            "Transferencia / CBU"
+          ],
+          "plazo": "",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "09:30 a.m."
     }
   ],
   "remitentesLista": [
