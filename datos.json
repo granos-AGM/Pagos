@@ -5448,8 +5448,9 @@
         }
       ],
       "observaciones": "Número de cuenta: Cuentas en Pesos  064-368599/6\nNúmero de CBU: 0720064988000036859968\nAlias de CBU: FAJA.ABEJA.BIBLIA\nTitular de la cuenta: Scheibengraf Franz\nDocumento: DNI - 17383782",
-      "estado": "pendiente",
-      "horaCarga": "09:27 a.m."
+      "estado": "gestionado",
+      "horaCarga": "09:27 a.m.",
+      "fechaGestionadoIso": "2026-12-03T13:07:11.656Z"
     },
     {
       "id": "1796300868678",
