@@ -5232,6 +5232,27 @@
       "observaciones": "",
       "estado": "pendiente",
       "horaCarga": "09:05"
+    },
+    {
+      "id": "1796299553833",
+      "remitente": "Maria Luz",
+      "fecha": "2026-12-03",
+      "items": [
+        {
+          "detalle": "CAON",
+          "monto": "",
+          "formas": [],
+          "plazo": "",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "09:05"
     }
   ],
   "remitentesLista": [
