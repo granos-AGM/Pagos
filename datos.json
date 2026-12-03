@@ -5208,6 +5208,30 @@
       "observaciones": "",
       "estado": "pendiente",
       "horaCarga": "09:04"
+    },
+    {
+      "id": "1796299547509",
+      "remitente": "Maria Luz",
+      "fecha": "2026-12-03",
+      "items": [
+        {
+          "detalle": "HUGO RAUL LOPEZ",
+          "monto": "847.513,12",
+          "formas": [
+            "E-Cheque",
+            "Cheque Físico"
+          ],
+          "plazo": "30 DIAS FF.",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "09:05"
     }
   ],
   "remitentesLista": [
