@@ -5283,8 +5283,9 @@
         }
       ],
       "observaciones": "ALIAS: transporteleosodero",
-      "estado": "pendiente",
-      "horaCarga": "09:20 a.m."
+      "estado": "gestionado",
+      "horaCarga": "09:20 a.m.",
+      "fechaGestionadoIso": "2026-12-03T13:36:35.366Z"
     },
     {
       "id": "1796300471934",
