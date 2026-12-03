@@ -5183,8 +5183,9 @@
         }
       ],
       "observaciones": "fecha de factura: 27-11-2026",
-      "estado": "pendiente",
-      "horaCarga": "04:57 p.m."
+      "estado": "gestionado",
+      "horaCarga": "04:57 p.m.",
+      "fechaGestionadoIso": "2026-12-03T13:20:36.788Z"
     },
     {
       "id": "1796299472026",
