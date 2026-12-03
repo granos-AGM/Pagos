@@ -5447,6 +5447,29 @@
       "observaciones": "Número de cuenta: Cuentas en Pesos  064-368599/6\nNúmero de CBU: 0720064988000036859968\nAlias de CBU: FAJA.ABEJA.BIBLIA\nTitular de la cuenta: Scheibengraf Franz\nDocumento: DNI - 17383782",
       "estado": "pendiente",
       "horaCarga": "09:27 a.m."
+    },
+    {
+      "id": "1796300868678",
+      "remitente": "Tomás",
+      "fecha": "2026-12-03",
+      "items": [
+        {
+          "detalle": "FIDEICOMISO RD",
+          "monto": "",
+          "formas": [
+            "E-Cheque"
+          ],
+          "plazo": "E-CHEQ AL 10/12",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "09:27 a.m."
     }
   ],
   "remitentesLista": [
