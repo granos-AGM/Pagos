@@ -5470,6 +5470,30 @@
       "observaciones": "",
       "estado": "pendiente",
       "horaCarga": "09:27 a.m."
+    },
+    {
+      "id": "1796300891118",
+      "remitente": "Tomás",
+      "fecha": "2026-12-03",
+      "items": [
+        {
+          "detalle": "JORGE FANTONE",
+          "monto": "900.000",
+          "formas": [
+            "107",
+            "Efectivo / Otro"
+          ],
+          "plazo": "",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "09:28 a.m."
     }
   ],
   "remitentesLista": [
