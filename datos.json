@@ -5282,29 +5282,6 @@
       "observaciones": "ALIAS: transporteleosodero",
       "estado": "pendiente",
       "horaCarga": "09:20 a.m."
-    },
-    {
-      "id": "1796300433718",
-      "remitente": "Tomás",
-      "fecha": "2026-12-03",
-      "items": [
-        {
-          "detalle": "PEREZ ARIEL",
-          "monto": "1.475.000",
-          "formas": [
-            "Cheque Físico"
-          ],
-          "plazo": "",
-          "cbu": "",
-          "vepPagador": "",
-          "vepContribuyente": "",
-          "linkPago": "",
-          "obsItem": ""
-        }
-      ],
-      "observaciones": "",
-      "estado": "pendiente",
-      "horaCarga": "09:20 a.m."
     }
   ],
   "remitentesLista": [
