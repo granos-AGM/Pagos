@@ -5722,6 +5722,29 @@
       "observaciones": "",
       "estado": "pendiente",
       "horaCarga": "12:53"
+    },
+    {
+      "id": "1796313315450",
+      "remitente": "Tomás",
+      "fecha": "2026-12-03",
+      "items": [
+        {
+          "detalle": "PEMBROKER SA",
+          "monto": "182.700",
+          "formas": [
+            "Transferencia / CBU"
+          ],
+          "plazo": "",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "12:55 p.m."
     }
   ],
   "remitentesLista": [
