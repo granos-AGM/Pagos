@@ -5667,6 +5667,29 @@
       "estado": "gestionado",
       "horaCarga": "09:46",
       "fechaGestionadoIso": "2026-12-03T12:52:21.658Z"
+    },
+    {
+      "id": "1796302634523",
+      "remitente": "Tomás",
+      "fecha": "2026-12-03",
+      "items": [
+        {
+          "detalle": "GLOBAL COMERCIO INTERNACIONAL - FACTURA 46530",
+          "monto": "412.980,30",
+          "formas": [
+            "E-Cheque"
+          ],
+          "plazo": "E-CHEQ 15 DIAS FF",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "09:57 a.m."
     }
   ],
   "remitentesLista": [
