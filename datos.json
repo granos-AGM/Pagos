@@ -5640,6 +5640,30 @@
       "observaciones": "",
       "estado": "pendiente",
       "horaCarga": "09:43 a.m."
+    },
+    {
+      "id": "1796301990940",
+      "remitente": "Maria Luz",
+      "fecha": "2026-12-03",
+      "items": [
+        {
+          "detalle": "FERRETERIA IND BARCELLONA",
+          "monto": "44.202,51",
+          "formas": [
+            "E-Cheque",
+            "Cheque Físico"
+          ],
+          "plazo": "30 DIAS FF",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "09:46"
     }
   ],
   "remitentesLista": [
