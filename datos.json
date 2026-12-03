@@ -5401,6 +5401,29 @@
       "observaciones": "",
       "estado": "pendiente",
       "horaCarga": "09:26 a.m."
+    },
+    {
+      "id": "1796300823526",
+      "remitente": "Tomás",
+      "fecha": "2026-12-03",
+      "items": [
+        {
+          "detalle": "MADINAT ILIBERIS - FACTURA 42",
+          "monto": "",
+          "formas": [
+            "Transferencia / CBU"
+          ],
+          "plazo": "",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "09:27 a.m."
     }
   ],
   "remitentesLista": [
