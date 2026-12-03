@@ -5616,6 +5616,29 @@
       "estado": "gestionado",
       "horaCarga": "09:33 a.m.",
       "fechaGestionadoIso": "2026-12-03T12:38:31.610Z"
+    },
+    {
+      "id": "1796301810322",
+      "remitente": "Alex",
+      "fecha": "2026-12-03",
+      "items": [
+        {
+          "detalle": "MOVILIZA S.R.L.",
+          "monto": "2.662.000",
+          "formas": [
+            "E-Cheque"
+          ],
+          "plazo": "30 FF - A",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "09:43 a.m."
     }
   ],
   "remitentesLista": [
