@@ -5282,6 +5282,30 @@
       "observaciones": "ALIAS: transporteleosodero",
       "estado": "pendiente",
       "horaCarga": "09:20 a.m."
+    },
+    {
+      "id": "1796300471934",
+      "remitente": "Tomás",
+      "fecha": "2026-12-03",
+      "items": [
+        {
+          "detalle": "PEREZ ARIEL - FACTURA 112",
+          "monto": "1.475.000",
+          "formas": [
+            "Cheque Físico",
+            "107"
+          ],
+          "plazo": "",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "09:21 a.m."
     }
   ],
   "remitentesLista": [
