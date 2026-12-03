@@ -5306,6 +5306,30 @@
       "observaciones": "",
       "estado": "pendiente",
       "horaCarga": "09:21 a.m."
+    },
+    {
+      "id": "1796300488912",
+      "remitente": "Tomás",
+      "fecha": "2026-12-03",
+      "items": [
+        {
+          "detalle": "ELVIO ARCE",
+          "monto": "370.400",
+          "formas": [
+            "Cheque Físico",
+            "107"
+          ],
+          "plazo": "",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "09:21 a.m."
     }
   ],
   "remitentesLista": [
