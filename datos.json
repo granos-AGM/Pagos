@@ -5330,30 +5330,6 @@
       "observaciones": "",
       "estado": "pendiente",
       "horaCarga": "09:21 a.m."
-    },
-    {
-      "id": "1796300513142",
-      "remitente": "Tomás",
-      "fecha": "2026-12-03",
-      "items": [
-        {
-          "detalle": "RSA SERVICIOS",
-          "monto": "15.126,33",
-          "formas": [
-            "E-Cheque",
-            "Transferencia / CBU"
-          ],
-          "plazo": "E-CHEQ AL DIA",
-          "cbu": "",
-          "vepPagador": "",
-          "vepContribuyente": "",
-          "linkPago": "",
-          "obsItem": ""
-        }
-      ],
-      "observaciones": "",
-      "estado": "pendiente",
-      "horaCarga": "09:21 a.m."
     }
   ],
   "remitentesLista": [
