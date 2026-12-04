@@ -5770,6 +5770,29 @@
       "observaciones": "",
       "estado": "pendiente",
       "horaCarga": "12:22 p.m."
+    },
+    {
+      "id": "1796399041541",
+      "remitente": "Tomás",
+      "fecha": "2026-12-04",
+      "items": [
+        {
+          "detalle": "PEMBROKER - FACTURA 12037",
+          "monto": "107.151",
+          "formas": [
+            "Transferencia / CBU"
+          ],
+          "plazo": "",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "12:44 p.m."
     }
   ],
   "remitentesLista": [
