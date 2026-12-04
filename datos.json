@@ -5746,6 +5746,30 @@
       "estado": "gestionado",
       "horaCarga": "12:55 p.m.",
       "fechaGestionadoIso": "2026-12-03T17:10:45.671Z"
+    },
+    {
+      "id": "1796397770428",
+      "remitente": "Tomás",
+      "fecha": "2026-12-04",
+      "items": [
+        {
+          "detalle": "IVALDI MAXIMILIANO - FACTURA 2485",
+          "monto": "5.922.000",
+          "formas": [
+            "Cheque Físico",
+            "107"
+          ],
+          "plazo": "0-30-45 DIAS",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "12:22 p.m."
     }
   ],
   "remitentesLista": [
