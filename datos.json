@@ -6131,6 +6131,29 @@
       "observaciones": "Nombre del titular: Martín Giraudo\nCuil: 20279216858\nN° de cuenta: CA $ 16352221414866\nAlias: CLAXON.COCHES.SODIO \nCBU: 0110222430022214148665",
       "estado": "pendiente",
       "horaCarga": "10:12 a.m."
+    },
+    {
+      "id": "1796908369408",
+      "remitente": "Tomás",
+      "fecha": "2026-12-10",
+      "items": [
+        {
+          "detalle": "HIDRABAT",
+          "monto": "",
+          "formas": [
+            "E-Cheque"
+          ],
+          "plazo": "30 DIAS FF",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "10:12 a.m."
     }
   ],
   "remitentesLista": [
