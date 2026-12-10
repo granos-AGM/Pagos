@@ -5794,6 +5794,29 @@
       "observaciones": "",
       "estado": "pendiente",
       "horaCarga": "12:44 p.m."
+    },
+    {
+      "id": "1796902772020",
+      "remitente": "Santiago",
+      "fecha": "2026-12-10",
+      "items": [
+        {
+          "detalle": "SISTEMA INTEGRAL S.A.S / FA 35-397",
+          "monto": "",
+          "formas": [
+            "Transferencia / CBU"
+          ],
+          "plazo": "",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "08:39"
     }
   ],
   "remitentesLista": [
