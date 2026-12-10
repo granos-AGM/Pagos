@@ -6085,6 +6085,29 @@
       "observaciones": "",
       "estado": "pendiente",
       "horaCarga": "10:11 a.m."
+    },
+    {
+      "id": "1796908313222",
+      "remitente": "Tomás",
+      "fecha": "2026-12-10",
+      "items": [
+        {
+          "detalle": "VIDEOJET",
+          "monto": "",
+          "formas": [
+            "E-Cheque"
+          ],
+          "plazo": "60 DIAS FF (CHEQUES PROPIO)",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "10:11 a.m."
     }
   ],
   "remitentesLista": [
