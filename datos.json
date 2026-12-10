@@ -6519,6 +6519,29 @@
       "observaciones": "EN CHEQUES COMO SIEMPRE",
       "estado": "pendiente",
       "horaCarga": "11:27 a.m."
+    },
+    {
+      "id": "1796914232545",
+      "remitente": "Santiago",
+      "fecha": "2026-12-10",
+      "items": [
+        {
+          "detalle": "MARMOLERIA LA FONTANA / FA 3-11",
+          "monto": "",
+          "formas": [
+            "E-Cheque"
+          ],
+          "plazo": "10-30-60-90 DIAS",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "11:50"
     }
   ],
   "remitentesLista": [
