@@ -6384,6 +6384,30 @@
       "observaciones": "",
       "estado": "pendiente",
       "horaCarga": "10:19 a.m."
+    },
+    {
+      "id": "1796908834551",
+      "remitente": "Maria Luz",
+      "fecha": "2026-12-10",
+      "items": [
+        {
+          "detalle": "DISTRIBUIDORA DEL ESTE",
+          "monto": "240.666,46",
+          "formas": [
+            "E-Cheque",
+            "Cheque Físico"
+          ],
+          "plazo": "30 DIAS FF",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "10:20"
     }
   ],
   "remitentesLista": [
