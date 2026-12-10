@@ -6177,6 +6177,29 @@
       "observaciones": "SOLO LA FACTURA 67770",
       "estado": "pendiente",
       "horaCarga": "10:13 a.m."
+    },
+    {
+      "id": "1796908444537",
+      "remitente": "Tomás",
+      "fecha": "2026-12-10",
+      "items": [
+        {
+          "detalle": "AISLANTES INDUSTRIALES - FACTURA 43480",
+          "monto": "",
+          "formas": [
+            "E-Cheque"
+          ],
+          "plazo": "30 DIAS FF",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "10:14 a.m."
     }
   ],
   "remitentesLista": [
