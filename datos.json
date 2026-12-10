@@ -6498,6 +6498,27 @@
       "estado": "gestionado",
       "horaCarga": "10:37 a.m.",
       "fechaGestionadoIso": "2026-12-10T14:07:05.007Z"
+    },
+    {
+      "id": "1796912846726",
+      "remitente": "Tomás",
+      "fecha": "2026-12-10",
+      "items": [
+        {
+          "detalle": "CENTRO PALLETS",
+          "monto": "9.000.000",
+          "formas": [],
+          "plazo": "",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "EN CHEQUES COMO SIEMPRE",
+      "estado": "pendiente",
+      "horaCarga": "11:27 a.m."
     }
   ],
   "remitentesLista": [
