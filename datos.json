@@ -6039,6 +6039,29 @@
       "observaciones": "",
       "estado": "pendiente",
       "horaCarga": "10:10 a.m."
+    },
+    {
+      "id": "1796908280667",
+      "remitente": "Tomás",
+      "fecha": "2026-12-10",
+      "items": [
+        {
+          "detalle": "NATALIA BAUDO E HIJOS - FACTURA 3986",
+          "monto": "",
+          "formas": [
+            "E-Cheque"
+          ],
+          "plazo": "30 DIAS FF",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "10:11 a.m."
     }
   ],
   "remitentesLista": [
