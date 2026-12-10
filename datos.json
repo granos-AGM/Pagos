@@ -6253,8 +6253,9 @@
         }
       ],
       "observaciones": "LAS FACTURAS MAS VIEJAS",
-      "estado": "pendiente",
-      "horaCarga": "10:15 a.m."
+      "estado": "gestionado",
+      "horaCarga": "10:15 a.m.",
+      "fechaGestionadoIso": "2026-12-10T13:52:09.625Z"
     },
     {
       "id": "1796908560404",
