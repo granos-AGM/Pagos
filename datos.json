@@ -5970,6 +5970,29 @@
       "estado": "gestionado",
       "horaCarga": "10:01",
       "fechaGestionadoIso": "2026-12-10T13:05:53.716Z"
+    },
+    {
+      "id": "1796908004950",
+      "remitente": "Maria Luz",
+      "fecha": "2026-12-10",
+      "items": [
+        {
+          "detalle": "PLEGADO CENTRO",
+          "monto": "146.500",
+          "formas": [
+            "E-Cheque"
+          ],
+          "plazo": "30 DIAS FF",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "10:06"
     }
   ],
   "remitentesLista": [
