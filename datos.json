@@ -6156,29 +6156,6 @@
       "horaCarga": "10:12 a.m."
     },
     {
-      "id": "1796908405862",
-      "remitente": "Tomás",
-      "fecha": "2026-12-10",
-      "items": [
-        {
-          "detalle": "POLOELECTRICO - FACTURA 67770",
-          "monto": "",
-          "formas": [
-            "E-Cheque"
-          ],
-          "plazo": "30-60-90 DAIS FF",
-          "cbu": "",
-          "vepPagador": "",
-          "vepContribuyente": "",
-          "linkPago": "",
-          "obsItem": ""
-        }
-      ],
-      "observaciones": "SOLO LA FACTURA 67770",
-      "estado": "pendiente",
-      "horaCarga": "10:13 a.m."
-    },
-    {
       "id": "1796908444537",
       "remitente": "Tomás",
       "fecha": "2026-12-10",
