@@ -6460,6 +6460,29 @@
       "observaciones": "",
       "estado": "pendiente",
       "horaCarga": "10:32"
+    },
+    {
+      "id": "1796909837256",
+      "remitente": "Tomás",
+      "fecha": "2026-12-10",
+      "items": [
+        {
+          "detalle": "DISTRIBUIDORA DE GAS DEL CENTRO",
+          "monto": "5.666.261,05",
+          "formas": [
+            "Transferencia / CBU"
+          ],
+          "plazo": "",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "TODAVIA NO ESTA CARGADA LA FACTURA",
+      "estado": "pendiente",
+      "horaCarga": "10:37 a.m."
     }
   ],
   "remitentesLista": [
