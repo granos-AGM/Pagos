@@ -6268,6 +6268,30 @@
       "observaciones": "",
       "estado": "pendiente",
       "horaCarga": "10:16 a.m."
+    },
+    {
+      "id": "1796908637344",
+      "remitente": "Tomás",
+      "fecha": "2026-12-10",
+      "items": [
+        {
+          "detalle": "GALBAÑO",
+          "monto": "",
+          "formas": [
+            "Cheque Físico",
+            "Efectivo / Otro"
+          ],
+          "plazo": "",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "MITAD, MITAD",
+      "estado": "pendiente",
+      "horaCarga": "10:17 a.m."
     }
   ],
   "remitentesLista": [
