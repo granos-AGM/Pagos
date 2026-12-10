@@ -6245,6 +6245,29 @@
       "observaciones": "LAS FACTURAS MAS VIEJAS",
       "estado": "pendiente",
       "horaCarga": "10:15 a.m."
+    },
+    {
+      "id": "1796908560404",
+      "remitente": "Tomás",
+      "fecha": "2026-12-10",
+      "items": [
+        {
+          "detalle": "SYL COMERCIAL - FACTURA 1012",
+          "monto": "",
+          "formas": [
+            "Cheque Físico"
+          ],
+          "plazo": "",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "10:16 a.m."
     }
   ],
   "remitentesLista": [
