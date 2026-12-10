@@ -5823,6 +5823,29 @@
       "estado": "gestionado",
       "horaCarga": "08:39",
       "fechaGestionadoIso": "2026-12-10T12:11:18.834Z"
+    },
+    {
+      "id": "1796906449548",
+      "remitente": "Alex",
+      "fecha": "2026-12-10",
+      "items": [
+        {
+          "detalle": "LAUMANN LOGISTICA & SERVICIOS",
+          "monto": "1.934.700",
+          "formas": [
+            "Cheque Físico"
+          ],
+          "plazo": "30 FF - 107",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": "El monto incluye flete + cheque rechazado. Si puede ser $576.700 al dia mejor, ya que seria la reposicion de un cheque rechazado por 2da vez."
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "09:40 a.m."
     }
   ],
   "remitentesLista": [
