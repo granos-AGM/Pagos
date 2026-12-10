@@ -6567,6 +6567,30 @@
       "estado": "gestionado",
       "horaCarga": "11:53",
       "fechaGestionadoIso": "2026-12-10T15:12:13.483Z"
+    },
+    {
+      "id": "1796918522017",
+      "remitente": "Santiago",
+      "fecha": "2026-12-10",
+      "items": [
+        {
+          "detalle": "MARTOLIO NEUMATICOS / FA 32-140514",
+          "monto": "",
+          "formas": [
+            "E-Cheque",
+            "Cheque Físico"
+          ],
+          "plazo": "0-30-60-90-120-150-180",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "13:02"
     }
   ],
   "remitentesLista": [
