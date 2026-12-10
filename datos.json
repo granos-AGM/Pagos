@@ -6409,6 +6409,30 @@
       "observaciones": "",
       "estado": "pendiente",
       "horaCarga": "10:20"
+    },
+    {
+      "id": "1796909099651",
+      "remitente": "Maria Luz",
+      "fecha": "2026-12-10",
+      "items": [
+        {
+          "detalle": "CAON ATILIO",
+          "monto": "10.990",
+          "formas": [
+            "E-Cheque",
+            "Transferencia / CBU"
+          ],
+          "plazo": "",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "10:24"
     }
   ],
   "remitentesLista": [
