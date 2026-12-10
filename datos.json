@@ -6223,6 +6223,30 @@
       "observaciones": "SOLO EL IVA DE ESTE FACTURA",
       "estado": "pendiente",
       "horaCarga": "10:14 a.m."
+    },
+    {
+      "id": "1796908498309",
+      "remitente": "Tomás",
+      "fecha": "2026-12-10",
+      "items": [
+        {
+          "detalle": "GLOBAL COMERCIO INTERNACIONAL - ND 1965",
+          "monto": "",
+          "formas": [
+            "E-Cheque",
+            "Transferencia / CBU"
+          ],
+          "plazo": "E-CHEQ AL DIA O TRANSFERENCIA",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "10:14 a.m."
     }
   ],
   "remitentesLista": [
