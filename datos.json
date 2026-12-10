@@ -6200,6 +6200,29 @@
       "observaciones": "",
       "estado": "pendiente",
       "horaCarga": "10:14 a.m."
+    },
+    {
+      "id": "1796908468171",
+      "remitente": "Tomás",
+      "fecha": "2026-12-10",
+      "items": [
+        {
+          "detalle": "CIMENTO - FACTURA 3130",
+          "monto": "",
+          "formas": [
+            "Cheque Físico"
+          ],
+          "plazo": "",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "SOLO EL IVA DE ESTE FACTURA",
+      "estado": "pendiente",
+      "horaCarga": "10:14 a.m."
     }
   ],
   "remitentesLista": [
