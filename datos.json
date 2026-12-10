@@ -6361,6 +6361,29 @@
       "observaciones": "",
       "estado": "pendiente",
       "horaCarga": "10:19 a.m."
+    },
+    {
+      "id": "1796908784723",
+      "remitente": "Tomás",
+      "fecha": "2026-12-10",
+      "items": [
+        {
+          "detalle": "Servet SA - N° Factura: 30-7848",
+          "monto": "",
+          "formas": [
+            "E-Cheque"
+          ],
+          "plazo": "E- cheq 30 dias",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "10:19 a.m."
     }
   ],
   "remitentesLista": [
