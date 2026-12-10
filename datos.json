@@ -6315,6 +6315,29 @@
       "observaciones": "",
       "estado": "pendiente",
       "horaCarga": "10:17 a.m."
+    },
+    {
+      "id": "1796908744821",
+      "remitente": "Tomás",
+      "fecha": "2026-12-10",
+      "items": [
+        {
+          "detalle": "Indigo Lumieres - N° Factura: 03 -0396",
+          "monto": "",
+          "formas": [
+            "E-Cheque"
+          ],
+          "plazo": "E-cheq 30 dias",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "10:19 a.m."
     }
   ],
   "remitentesLista": [
