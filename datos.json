@@ -6592,6 +6592,29 @@
       "observaciones": "",
       "estado": "pendiente",
       "horaCarga": "13:02"
+    },
+    {
+      "id": "1797003998011",
+      "remitente": "Tomás",
+      "fecha": "2026-12-11",
+      "items": [
+        {
+          "detalle": "LOGISTICA FIRMANI - FACTURA 755",
+          "monto": "",
+          "formas": [
+            "E-Cheque"
+          ],
+          "plazo": "AL DIA",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "12:46 p.m."
     }
   ],
   "remitentesLista": [
