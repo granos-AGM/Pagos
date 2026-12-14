@@ -6517,8 +6517,9 @@
         }
       ],
       "observaciones": "EN CHEQUES COMO SIEMPRE",
-      "estado": "pendiente",
-      "horaCarga": "11:27 a.m."
+      "estado": "gestionado",
+      "horaCarga": "11:27 a.m.",
+      "fechaGestionadoIso": "2026-12-14T12:41:22.401Z"
     },
     {
       "id": "1796914232545",
