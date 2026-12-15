@@ -6759,6 +6759,29 @@
       "observaciones": "",
       "estado": "pendiente",
       "horaCarga": "10:15 a.m."
+    },
+    {
+      "id": "1797340623531",
+      "remitente": "Tomás",
+      "fecha": "2026-12-15",
+      "items": [
+        {
+          "detalle": "ENERGIA SUDAMERICANA - FACTURA 26635",
+          "monto": "",
+          "formas": [
+            "E-Cheque"
+          ],
+          "plazo": "VENCE EL 23/12",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "10:17 a.m."
     }
   ],
   "remitentesLista": [
