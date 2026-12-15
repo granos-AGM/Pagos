@@ -6955,8 +6955,9 @@
         }
       ],
       "observaciones": "",
-      "estado": "pendiente",
-      "horaCarga": "12:01 p.m."
+      "estado": "gestionado",
+      "horaCarga": "12:01 p.m.",
+      "fechaGestionadoIso": "2026-12-15T15:04:51.726Z"
     }
   ],
   "remitentesLista": [
