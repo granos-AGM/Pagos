@@ -6690,6 +6690,29 @@
       "observaciones": "",
       "estado": "pendiente",
       "horaCarga": "10:14 a.m."
+    },
+    {
+      "id": "1797340504387",
+      "remitente": "Tomás",
+      "fecha": "2026-12-15",
+      "items": [
+        {
+          "detalle": "LA CONFECCIONADORA - FACTURA 3181",
+          "monto": "",
+          "formas": [
+            "E-Cheque"
+          ],
+          "plazo": "30 DIAS FF",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "10:15 a.m."
     }
   ],
   "remitentesLista": [
