@@ -6713,6 +6713,29 @@
       "observaciones": "",
       "estado": "pendiente",
       "horaCarga": "10:15 a.m."
+    },
+    {
+      "id": "1797340521861",
+      "remitente": "Tomás",
+      "fecha": "2026-12-15",
+      "items": [
+        {
+          "detalle": "FUGRAN - FACTURA 25590",
+          "monto": "",
+          "formas": [
+            "E-Cheque"
+          ],
+          "plazo": "30 DIAS FF",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "10:15 a.m."
     }
   ],
   "remitentesLista": [
