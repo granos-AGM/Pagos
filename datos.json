@@ -6782,6 +6782,29 @@
       "observaciones": "",
       "estado": "pendiente",
       "horaCarga": "10:17 a.m."
+    },
+    {
+      "id": "1797340659942",
+      "remitente": "Tomás",
+      "fecha": "2026-12-15",
+      "items": [
+        {
+          "detalle": "SCAGLIARINI VALERIA - FACTURA 388",
+          "monto": "",
+          "formas": [
+            "Transferencia / CBU"
+          ],
+          "plazo": "",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "10:17 a.m."
     }
   ],
   "remitentesLista": [
