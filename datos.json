@@ -6759,30 +6759,6 @@
       "observaciones": "",
       "estado": "pendiente",
       "horaCarga": "10:15 a.m."
-    },
-    {
-      "id": "1797340569173",
-      "remitente": "Tomás",
-      "fecha": "2026-12-15",
-      "items": [
-        {
-          "detalle": "LOGISTICA FIRMANI",
-          "monto": "",
-          "formas": [
-            "E-Cheque",
-            "Transferencia / CBU"
-          ],
-          "plazo": "E-CHEQ AL DIA O TRANSFERENCIA",
-          "cbu": "",
-          "vepPagador": "",
-          "vepContribuyente": "",
-          "linkPago": "",
-          "obsItem": ""
-        }
-      ],
-      "observaciones": "",
-      "estado": "pendiente",
-      "horaCarga": "10:16 a.m."
     }
   ],
   "remitentesLista": [
