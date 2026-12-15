@@ -6874,6 +6874,30 @@
       "observaciones": "",
       "estado": "pendiente",
       "horaCarga": "10:19 a.m."
+    },
+    {
+      "id": "1797340822879",
+      "remitente": "Tomás",
+      "fecha": "2026-12-15",
+      "items": [
+        {
+          "detalle": "COOPERATIVA DE SERVICIOS PUBLICOS DE COLAZO",
+          "monto": "170.008.672",
+          "formas": [
+            "E-Cheque",
+            "Cheque Físico"
+          ],
+          "plazo": "VENCEN EL 21/12",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "10:20 a.m."
     }
   ],
   "remitentesLista": [
