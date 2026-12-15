@@ -6207,8 +6207,9 @@
         }
       ],
       "observaciones": "SOLO EL IVA DE ESTE FACTURA",
-      "estado": "pendiente",
-      "horaCarga": "10:14 a.m."
+      "estado": "gestionado",
+      "horaCarga": "10:14 a.m.",
+      "fechaGestionadoIso": "2026-12-15T11:56:57.105Z"
     },
     {
       "id": "1796908498309",
