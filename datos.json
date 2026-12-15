@@ -6851,6 +6851,29 @@
       "observaciones": "",
       "estado": "pendiente",
       "horaCarga": "10:18 a.m."
+    },
+    {
+      "id": "1797340782816",
+      "remitente": "Tomás",
+      "fecha": "2026-12-15",
+      "items": [
+        {
+          "detalle": "BARRIO JUAN MANUEL - FACTURA 662",
+          "monto": "",
+          "formas": [
+            "E-Cheque"
+          ],
+          "plazo": "50% E-CHEQ AL DIA Y 50% E-CHEQ A 30 DIAS FF",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "10:19 a.m."
     }
   ],
   "remitentesLista": [
