@@ -6616,6 +6616,29 @@
       "observaciones": "",
       "estado": "pendiente",
       "horaCarga": "12:46 p.m."
+    },
+    {
+      "id": "1797334959155",
+      "remitente": "Santiago",
+      "fecha": "2026-12-15",
+      "items": [
+        {
+          "detalle": "SASIA GERMAN",
+          "monto": "130.000",
+          "formas": [
+            "107"
+          ],
+          "plazo": "",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": "GOMERIA"
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "08:42"
     }
   ],
   "remitentesLista": [
