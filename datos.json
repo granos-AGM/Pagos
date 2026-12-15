@@ -6934,6 +6934,29 @@
       "estado": "gestionado",
       "horaCarga": "10:20 a.m.",
       "fechaGestionadoIso": "2026-12-15T14:21:22.324Z"
+    },
+    {
+      "id": "1797346906656",
+      "remitente": "Tomás",
+      "fecha": "2026-12-15",
+      "items": [
+        {
+          "detalle": "EMBALAJES DEL CENTRO - FACTURA 17280",
+          "monto": "1.266.894,20",
+          "formas": [
+            "E-Cheque"
+          ],
+          "plazo": "30 DIAS FF",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "12:01 p.m."
     }
   ],
   "remitentesLista": [
