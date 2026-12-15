@@ -6828,6 +6828,27 @@
       "observaciones": "",
       "estado": "pendiente",
       "horaCarga": "10:18 a.m."
+    },
+    {
+      "id": "1797340702982",
+      "remitente": "Tomás",
+      "fecha": "2026-12-15",
+      "items": [
+        {
+          "detalle": "CABRERA ARIEL",
+          "monto": "4.407.000",
+          "formas": [],
+          "plazo": "",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "10:18 a.m."
     }
   ],
   "remitentesLista": [
