@@ -7028,6 +7028,29 @@
       "observaciones": "",
       "estado": "pendiente",
       "horaCarga": "01:38 p.m."
+    },
+    {
+      "id": "1797439205786",
+      "remitente": "Alex",
+      "fecha": "2026-12-16",
+      "items": [
+        {
+          "detalle": "GUINOT LUIS ALBERTO",
+          "monto": "1.815.000",
+          "formas": [
+            "E-Cheque"
+          ],
+          "plazo": "30 FF - A",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "01:40 p.m."
     }
   ],
   "remitentesLista": [
