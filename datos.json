@@ -6958,6 +6958,29 @@
       "estado": "gestionado",
       "horaCarga": "12:01 p.m.",
       "fechaGestionadoIso": "2026-12-15T15:04:51.726Z"
+    },
+    {
+      "id": "1797433550677",
+      "remitente": "Tomás",
+      "fecha": "2026-12-16",
+      "items": [
+        {
+          "detalle": "ROBERTO GIORDANENGO E HIJOS S.R.L. - FACTURA 2662",
+          "monto": "332.000",
+          "formas": [
+            "Transferencia / CBU"
+          ],
+          "plazo": "",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "LA FACTURA ESTA HECHA POR $432.000 PERO AYER SE LE TRANSFIRIO $100.000 PARA SEÑAR, QUEDA PENIENTE DE PAGO SOLO EL SALDO DE $332.000",
+      "estado": "pendiente",
+      "horaCarga": "12:05 p.m."
     }
   ],
   "remitentesLista": [
