@@ -6979,8 +6979,9 @@
         }
       ],
       "observaciones": "LA FACTURA ESTA HECHA POR $432.000 PERO AYER SE LE TRANSFIRIO $100.000 PARA SEÑAR, QUEDA PENIENTE DE PAGO SOLO EL SALDO DE $332.000",
-      "estado": "pendiente",
-      "horaCarga": "12:05 p.m."
+      "estado": "gestionado",
+      "horaCarga": "12:05 p.m.",
+      "fechaGestionadoIso": "2026-12-16T15:16:30.490Z"
     }
   ],
   "remitentesLista": [
