@@ -7051,6 +7051,29 @@
       "observaciones": "",
       "estado": "pendiente",
       "horaCarga": "01:40 p.m."
+    },
+    {
+      "id": "1797439331946",
+      "remitente": "Alex",
+      "fecha": "2026-12-16",
+      "items": [
+        {
+          "detalle": "FERRERO, CELSIO SEBASTIAN Y FERRERO, JIM",
+          "monto": "3.800.000",
+          "formas": [
+            "Cheque Físico"
+          ],
+          "plazo": "30 FF - 107",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "01:42 p.m."
     }
   ],
   "remitentesLista": [
