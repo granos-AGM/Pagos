@@ -7241,8 +7241,9 @@
         }
       ],
       "observaciones": "",
-      "estado": "pendiente",
-      "horaCarga": "09:23 a.m."
+      "estado": "gestionado",
+      "horaCarga": "09:23 a.m.",
+      "fechaGestionadoIso": "2026-12-17T12:32:27.897Z"
     },
     {
       "id": "1797510239739",
