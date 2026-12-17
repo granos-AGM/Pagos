@@ -7343,6 +7343,29 @@
       "estado": "gestionado",
       "horaCarga": "11:02",
       "fechaGestionadoIso": "2026-12-17T14:10:20.863Z"
+    },
+    {
+      "id": "1797521353520",
+      "remitente": "Maria Luz",
+      "fecha": "2026-12-17",
+      "items": [
+        {
+          "detalle": "NEW TIME",
+          "monto": "70.000",
+          "formas": [
+            "Transferencia / CBU"
+          ],
+          "plazo": "",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "12:29"
     }
   ],
   "remitentesLista": [
