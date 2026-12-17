@@ -7366,6 +7366,29 @@
       "observaciones": "",
       "estado": "pendiente",
       "horaCarga": "12:29"
+    },
+    {
+      "id": "1797521433263",
+      "remitente": "Maria Luz",
+      "fecha": "2026-12-17",
+      "items": [
+        {
+          "detalle": "EXPRESO LANCIONI",
+          "monto": "1.387.190,80",
+          "formas": [
+            "E-Cheque"
+          ],
+          "plazo": "30 DIAS FF",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "12:30"
     }
   ],
   "remitentesLista": [
