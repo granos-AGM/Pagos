@@ -7194,6 +7194,30 @@
       "observaciones": "",
       "estado": "pendiente",
       "horaCarga": "09:21 a.m."
+    },
+    {
+      "id": "1797510123524",
+      "remitente": "Tomás",
+      "fecha": "2026-12-17",
+      "items": [
+        {
+          "detalle": "MORELLO GABRIELA - FACTURA 141226",
+          "monto": "",
+          "formas": [
+            "Cheque Físico",
+            "107"
+          ],
+          "plazo": "",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "ESTE PAGO LO RETIRAN DE LA OFICINA DE VILLA MARIA",
+      "estado": "pendiente",
+      "horaCarga": "09:22 a.m."
     }
   ],
   "remitentesLista": [
