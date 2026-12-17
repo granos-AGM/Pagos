@@ -7218,6 +7218,29 @@
       "observaciones": "ESTE PAGO LO RETIRAN DE LA OFICINA DE VILLA MARIA",
       "estado": "pendiente",
       "horaCarga": "09:22 a.m."
+    },
+    {
+      "id": "1797510191743",
+      "remitente": "Tomás",
+      "fecha": "2026-12-17",
+      "items": [
+        {
+          "detalle": "INGROB",
+          "monto": "",
+          "formas": [
+            "Transferencia / CBU"
+          ],
+          "plazo": "",
+          "cbu": "ELECTRI.POLO.ICBC",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "09:23 a.m."
     }
   ],
   "remitentesLista": [
