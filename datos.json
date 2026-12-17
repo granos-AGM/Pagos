@@ -7266,6 +7266,29 @@
       "observaciones": "MITAD CHEQUES, MITAD EFECTIVO.",
       "estado": "pendiente",
       "horaCarga": "09:23 a.m."
+    },
+    {
+      "id": "1797510254051",
+      "remitente": "Tomás",
+      "fecha": "2026-12-17",
+      "items": [
+        {
+          "detalle": "MADINAT ILIBERIS - FACTURA43",
+          "monto": "",
+          "formas": [
+            "Transferencia / CBU"
+          ],
+          "plazo": "",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "09:24 a.m."
     }
   ],
   "remitentesLista": [
