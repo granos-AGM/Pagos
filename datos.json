@@ -7437,6 +7437,30 @@
       "observaciones": "",
       "estado": "pendiente",
       "horaCarga": "12:32"
+    },
+    {
+      "id": "1797521644017",
+      "remitente": "Maria Luz",
+      "fecha": "2026-12-17",
+      "items": [
+        {
+          "detalle": "DYGELEC",
+          "monto": "1.217.485,79",
+          "formas": [
+            "E-Cheque",
+            "Cheque Físico"
+          ],
+          "plazo": "30 DIAS FF",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "12:34"
     }
   ],
   "remitentesLista": [
