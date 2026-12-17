@@ -7101,6 +7101,29 @@
       "estado": "gestionado",
       "horaCarga": "08:36 a.m.",
       "fechaGestionadoIso": "2026-12-17T11:38:37.328Z"
+    },
+    {
+      "id": "1797509006798",
+      "remitente": "Santiago",
+      "fecha": "2026-12-17",
+      "items": [
+        {
+          "detalle": "SOCIEDAD DE ACOPIADORES DE GRANOS /  FC 15-35830",
+          "monto": "",
+          "formas": [
+            "Transferencia / CBU"
+          ],
+          "plazo": "",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "09:03"
     }
   ],
   "remitentesLista": [
