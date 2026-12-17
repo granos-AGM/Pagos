@@ -7076,6 +7076,30 @@
       "observaciones": "",
       "estado": "pendiente",
       "horaCarga": "01:42 p.m."
+    },
+    {
+      "id": "1797507372741",
+      "remitente": "Alex",
+      "fecha": "2026-12-17",
+      "items": [
+        {
+          "detalle": "HORIZONTE LOGISTICA",
+          "monto": "6.000.000",
+          "formas": [
+            "E-Cheque",
+            "Cheque Físico"
+          ],
+          "plazo": "30 FF - A",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "08:36 a.m."
     }
   ],
   "remitentesLista": [
