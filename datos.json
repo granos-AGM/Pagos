@@ -7241,6 +7241,31 @@
       "observaciones": "",
       "estado": "pendiente",
       "horaCarga": "09:23 a.m."
+    },
+    {
+      "id": "1797510239739",
+      "remitente": "Tomás",
+      "fecha": "2026-12-17",
+      "items": [
+        {
+          "detalle": "TADEO GALBAÑO - FACTURA2821",
+          "monto": "",
+          "formas": [
+            "Cheque Físico",
+            "107",
+            "Efectivo / Otro"
+          ],
+          "plazo": "",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "MITAD CHEQUES, MITAD EFECTIVO.",
+      "estado": "pendiente",
+      "horaCarga": "09:23 a.m."
     }
   ],
   "remitentesLista": [
