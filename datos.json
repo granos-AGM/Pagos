@@ -7294,6 +7294,30 @@
       "estado": "gestionado",
       "horaCarga": "09:24 a.m.",
       "fechaGestionadoIso": "2026-12-17T12:34:18.675Z"
+    },
+    {
+      "id": "1797513182222",
+      "remitente": "Tomás",
+      "fecha": "2026-12-17",
+      "items": [
+        {
+          "detalle": "ABRATE JUAN JOSE - FACTURA 171226",
+          "monto": "1.050.000",
+          "formas": [
+            "107",
+            "Efectivo / Otro"
+          ],
+          "plazo": "",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "10:13 a.m."
     }
   ],
   "remitentesLista": [
