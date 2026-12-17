@@ -7319,6 +7319,29 @@
       "estado": "gestionado",
       "horaCarga": "10:13 a.m.",
       "fechaGestionadoIso": "2026-12-17T13:21:54.247Z"
+    },
+    {
+      "id": "1797516134270",
+      "remitente": "Santiago",
+      "fecha": "2026-12-17",
+      "items": [
+        {
+          "detalle": "CAMPOAMIGO / FA 2-468",
+          "monto": "",
+          "formas": [
+            "E-Cheque"
+          ],
+          "plazo": "30 DIAS",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "11:02"
     }
   ],
   "remitentesLista": [
