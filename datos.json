@@ -7389,6 +7389,30 @@
       "observaciones": "",
       "estado": "pendiente",
       "horaCarga": "12:30"
+    },
+    {
+      "id": "1797521486115",
+      "remitente": "Maria Luz",
+      "fecha": "2026-12-17",
+      "items": [
+        {
+          "detalle": "COMERCIAL DEMBER",
+          "monto": "286.386,53",
+          "formas": [
+            "E-Cheque",
+            "Cheque Físico"
+          ],
+          "plazo": "30 DIAS FF",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "12:31"
     }
   ],
   "remitentesLista": [
