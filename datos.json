@@ -7171,6 +7171,29 @@
       "observaciones": "",
       "estado": "pendiente",
       "horaCarga": "09:21 a.m."
+    },
+    {
+      "id": "1797510096040",
+      "remitente": "Tomás",
+      "fecha": "2026-12-17",
+      "items": [
+        {
+          "detalle": "MARTINEZ ROLANDO FABIAN - FACTURA 2934",
+          "monto": "",
+          "formas": [
+            "E-Cheque"
+          ],
+          "plazo": "30 DIAS FF",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "09:21 a.m."
     }
   ],
   "remitentesLista": [
