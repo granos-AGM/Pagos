@@ -7638,6 +7638,30 @@
       "estado": "gestionado",
       "horaCarga": "09:14",
       "fechaGestionadoIso": "2026-12-22T12:26:29.998Z"
+    },
+    {
+      "id": "1797942508851",
+      "remitente": "Maria Luz",
+      "fecha": "2026-12-22",
+      "items": [
+        {
+          "detalle": "POGLIOTTI",
+          "monto": "2.488.062,50",
+          "formas": [
+            "E-Cheque",
+            "Cheque Físico"
+          ],
+          "plazo": "30 DIAS FF",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "09:28"
     }
   ],
   "remitentesLista": [
