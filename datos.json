@@ -7825,6 +7825,29 @@
       "observaciones": "",
       "estado": "pendiente",
       "horaCarga": "09:45 a.m."
+    },
+    {
+      "id": "1797943542233",
+      "remitente": "Tomás",
+      "fecha": "2026-12-22",
+      "items": [
+        {
+          "detalle": "GONELLA LUIS RUBEN",
+          "monto": "",
+          "formas": [
+            "E-Cheque"
+          ],
+          "plazo": "30 DIAS FF",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "09:45 a.m."
     }
   ],
   "remitentesLista": [
