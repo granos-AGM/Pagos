@@ -7662,6 +7662,29 @@
       "observaciones": "",
       "estado": "pendiente",
       "horaCarga": "09:28"
+    },
+    {
+      "id": "1797943365487",
+      "remitente": "Tomás",
+      "fecha": "2026-12-22",
+      "items": [
+        {
+          "detalle": "LOPEZ QUIMICA - FACTURA 2568",
+          "monto": "",
+          "formas": [
+            "E-Cheque"
+          ],
+          "plazo": "30 DIAS FF",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "09:42 a.m."
     }
   ],
   "remitentesLista": [
