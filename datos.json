@@ -7779,6 +7779,29 @@
       "observaciones": "",
       "estado": "pendiente",
       "horaCarga": "09:44 a.m."
+    },
+    {
+      "id": "1797943505342",
+      "remitente": "Tomás",
+      "fecha": "2026-12-22",
+      "items": [
+        {
+          "detalle": "GRUPO EON",
+          "monto": "",
+          "formas": [
+            "Transferencia / CBU"
+          ],
+          "plazo": "",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "09:45 a.m."
     }
   ],
   "remitentesLista": [
