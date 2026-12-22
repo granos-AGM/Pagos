@@ -7564,6 +7564,29 @@
       "estado": "gestionado",
       "horaCarga": "08:33 a.m.",
       "fechaGestionadoIso": "2026-12-22T11:57:01.818Z"
+    },
+    {
+      "id": "1797941561915",
+      "remitente": "Maria Luz",
+      "fecha": "2026-12-22",
+      "items": [
+        {
+          "detalle": "GOODAPPS",
+          "monto": "778.336,13",
+          "formas": [
+            "E-Cheque"
+          ],
+          "plazo": "AL DIA",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "09:12"
     }
   ],
   "remitentesLista": [
