@@ -7881,6 +7881,29 @@
       "estado": "gestionado",
       "horaCarga": "09:47 a.m.",
       "fechaGestionadoIso": "2026-12-22T13:10:19.915Z"
+    },
+    {
+      "id": "1797945677719",
+      "remitente": "Alex",
+      "fecha": "2026-12-22",
+      "items": [
+        {
+          "detalle": "ROVERES CARLOS MARCELO",
+          "monto": "1.879.900",
+          "formas": [
+            "Cheque Físico"
+          ],
+          "plazo": "107",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "10:21 a.m."
     }
   ],
   "remitentesLista": [
