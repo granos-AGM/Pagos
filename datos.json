@@ -7802,6 +7802,29 @@
       "observaciones": "",
       "estado": "pendiente",
       "horaCarga": "09:45 a.m."
+    },
+    {
+      "id": "1797943523836",
+      "remitente": "Tomás",
+      "fecha": "2026-12-22",
+      "items": [
+        {
+          "detalle": "SERVICIOS E INSUMOS ASOCIADOS - FACTURA 610",
+          "monto": "",
+          "formas": [
+            "Transferencia / CBU"
+          ],
+          "plazo": "",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "09:45 a.m."
     }
   ],
   "remitentesLista": [
