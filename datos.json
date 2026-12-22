@@ -7904,6 +7904,29 @@
       "observaciones": "",
       "estado": "pendiente",
       "horaCarga": "10:21 a.m."
+    },
+    {
+      "id": "1797948489547",
+      "remitente": "Tomás",
+      "fecha": "2026-12-22",
+      "items": [
+        {
+          "detalle": "MADALA ABELARDO - FACTURA 34313",
+          "monto": "",
+          "formas": [
+            "E-Cheque"
+          ],
+          "plazo": "30 DIAS FF",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "11:08 a.m."
     }
   ],
   "remitentesLista": [
