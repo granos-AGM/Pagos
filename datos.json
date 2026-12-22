@@ -7708,6 +7708,29 @@
       "observaciones": "",
       "estado": "pendiente",
       "horaCarga": "09:43 a.m."
+    },
+    {
+      "id": "1797943433799",
+      "remitente": "Tomás",
+      "fecha": "2026-12-22",
+      "items": [
+        {
+          "detalle": "WD - PARTE EN A",
+          "monto": "",
+          "formas": [
+            "E-Cheque"
+          ],
+          "plazo": "45 DIAS FF",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "09:43 a.m."
     }
   ],
   "remitentesLista": [
