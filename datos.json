@@ -7220,8 +7220,9 @@
         }
       ],
       "observaciones": "ESTE PAGO LO RETIRAN DE LA OFICINA DE VILLA MARIA",
-      "estado": "pendiente",
-      "horaCarga": "09:22 a.m."
+      "estado": "gestionado",
+      "horaCarga": "09:22 a.m.",
+      "fechaGestionadoIso": "2026-12-22T12:02:46.186Z"
     },
     {
       "id": "1797510191743",
