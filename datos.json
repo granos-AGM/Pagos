@@ -7587,6 +7587,30 @@
       "observaciones": "",
       "estado": "pendiente",
       "horaCarga": "09:12"
+    },
+    {
+      "id": "1797941641541",
+      "remitente": "Maria Luz",
+      "fecha": "2026-12-22",
+      "items": [
+        {
+          "detalle": "ROJOSOFT",
+          "monto": "3.967.688,57",
+          "formas": [
+            "E-Cheque",
+            "Cheque Físico"
+          ],
+          "plazo": "30 DIAS FF.",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "09:14"
     }
   ],
   "remitentesLista": [
