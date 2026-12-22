@@ -7611,6 +7611,30 @@
       "observaciones": "",
       "estado": "pendiente",
       "horaCarga": "09:14"
+    },
+    {
+      "id": "1797941683116",
+      "remitente": "Maria Luz",
+      "fecha": "2026-12-22",
+      "items": [
+        {
+          "detalle": "SCAUSO",
+          "monto": "839.207,25",
+          "formas": [
+            "E-Cheque",
+            "Cheque Físico"
+          ],
+          "plazo": "30 DIAS FF",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "09:14"
     }
   ],
   "remitentesLista": [
