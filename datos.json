@@ -7534,6 +7534,29 @@
       "observaciones": "",
       "estado": "pendiente",
       "horaCarga": "08:29 a.m."
+    },
+    {
+      "id": "1797939197491",
+      "remitente": "Alex",
+      "fecha": "2026-12-22",
+      "items": [
+        {
+          "detalle": "BOETO VICTOR HUGO MATEO",
+          "monto": "2.400.000",
+          "formas": [
+            "Cheque Físico"
+          ],
+          "plazo": "107",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "08:33 a.m."
     }
   ],
   "remitentesLista": [
