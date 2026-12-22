@@ -7849,6 +7849,29 @@
       "observaciones": "",
       "estado": "pendiente",
       "horaCarga": "09:45 a.m."
+    },
+    {
+      "id": "1797943647502",
+      "remitente": "Tomás",
+      "fecha": "2026-12-22",
+      "items": [
+        {
+          "detalle": "BRUNO STORTI MARIA INES - FACTURA 3085",
+          "monto": "",
+          "formas": [
+            "Transferencia / CBU"
+          ],
+          "plazo": "",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "BRUNO STORTI, MARIA INES\nCUIT 27-22314962-1\nCBU 0070076430004128481922\nBANCO GALICIA. SUCURSAL 76\nCAJA DE AHORRO\nALIAS: pardo.atasco.atado",
+      "estado": "pendiente",
+      "horaCarga": "09:47 a.m."
     }
   ],
   "remitentesLista": [
