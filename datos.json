@@ -8069,6 +8069,30 @@
       "observaciones": "",
       "estado": "pendiente",
       "horaCarga": "09:09"
+    },
+    {
+      "id": "1798546415392",
+      "remitente": "Maria Luz",
+      "fecha": "2026-12-29",
+      "items": [
+        {
+          "detalle": "ALDO F BENITO",
+          "monto": "948.897,02",
+          "formas": [
+            "E-Cheque",
+            "Cheque Físico"
+          ],
+          "plazo": "30 DIAS FF",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "09:13"
     }
   ],
   "remitentesLista": [
