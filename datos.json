@@ -8172,6 +8172,31 @@
       "estado": "gestionado",
       "horaCarga": "10:08",
       "fechaGestionadoIso": "2026-12-29T13:42:12.417Z"
+    },
+    {
+      "id": "1798556923167",
+      "remitente": "Tomás",
+      "fecha": "2026-12-29",
+      "items": [
+        {
+          "detalle": "GALBAÑO",
+          "monto": "",
+          "formas": [
+            "Cheque Físico",
+            "Transferencia / CBU",
+            "107"
+          ],
+          "plazo": "",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "12:08 p.m."
     }
   ],
   "remitentesLista": [
