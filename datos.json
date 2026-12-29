@@ -8117,6 +8117,29 @@
       "observaciones": "",
       "estado": "pendiente",
       "horaCarga": "09:25"
+    },
+    {
+      "id": "1798548185725",
+      "remitente": "Santiago",
+      "fecha": "2026-12-29",
+      "items": [
+        {
+          "detalle": "DANIEL CASALE",
+          "monto": "850.000",
+          "formas": [
+            "107"
+          ],
+          "plazo": "",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": "Arreglo extractora de granos"
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "09:43"
     }
   ],
   "remitentesLista": [
