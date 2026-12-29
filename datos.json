@@ -8197,6 +8197,30 @@
       "observaciones": "",
       "estado": "pendiente",
       "horaCarga": "12:08 p.m."
+    },
+    {
+      "id": "1798557943119",
+      "remitente": "Alex",
+      "fecha": "2026-12-29",
+      "items": [
+        {
+          "detalle": "LOGÍSTICA TRANLEB",
+          "monto": "1.800.000",
+          "formas": [
+            "Cheque Físico",
+            "Transferencia / CBU"
+          ],
+          "plazo": "AL DIA - 107",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": "DEVOLUCION DE CHEQUE RECHAZADO"
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "12:25 p.m."
     }
   ],
   "remitentesLista": [
