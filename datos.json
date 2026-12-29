@@ -8197,30 +8197,6 @@
       "observaciones": "",
       "estado": "pendiente",
       "horaCarga": "12:08 p.m."
-    },
-    {
-      "id": "1798557840215",
-      "remitente": "Alex",
-      "fecha": "2026-12-29",
-      "items": [
-        {
-          "detalle": "LOGISTICA TRANLEB S.A.S",
-          "monto": "1.800.000",
-          "formas": [
-            "Cheque Físico",
-            "Transferencia / CBU"
-          ],
-          "plazo": "CHEQUE AL DIA",
-          "cbu": "",
-          "vepPagador": "",
-          "vepContribuyente": "",
-          "linkPago": "",
-          "obsItem": "DEVOLUCION DE CHUEQUE RECHAZADO, SI SE REALIZA CON TRANSFERENCIA LE PIDO DATOS AL TRANSPORTE"
-        }
-      ],
-      "observaciones": "",
-      "estado": "pendiente",
-      "horaCarga": "12:24 p.m."
     }
   ],
   "remitentesLista": [
