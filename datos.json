@@ -7951,6 +7951,29 @@
       "observaciones": "",
       "estado": "pendiente",
       "horaCarga": "08:25 a.m."
+    },
+    {
+      "id": "1798543955563",
+      "remitente": "Alex",
+      "fecha": "2026-12-29",
+      "items": [
+        {
+          "detalle": "FORASTIERI MARISA ELIZABET",
+          "monto": "1.077.868",
+          "formas": [
+            "E-Cheque"
+          ],
+          "plazo": "30 FF - A",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "08:32 a.m."
     }
   ],
   "remitentesLista": [
