@@ -7928,6 +7928,29 @@
       "observaciones": "",
       "estado": "pendiente",
       "horaCarga": "11:08 a.m."
+    },
+    {
+      "id": "1798543510784",
+      "remitente": "Alex",
+      "fecha": "2026-12-29",
+      "items": [
+        {
+          "detalle": "MOVILIZA S.R.L.",
+          "monto": "1.815.000",
+          "formas": [
+            "E-Cheque"
+          ],
+          "plazo": "30 FF - A",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "08:25 a.m."
     }
   ],
   "remitentesLista": [
