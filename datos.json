@@ -8093,6 +8093,29 @@
       "observaciones": "",
       "estado": "pendiente",
       "horaCarga": "09:13"
+    },
+    {
+      "id": "1798547158080",
+      "remitente": "Maria Luz",
+      "fecha": "2026-12-29",
+      "items": [
+        {
+          "detalle": "POLIGAR",
+          "monto": "376.157,27",
+          "formas": [
+            "E-Cheque"
+          ],
+          "plazo": "30 DIAS FF.",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": "No menores a 35 mil"
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "09:25"
     }
   ],
   "remitentesLista": [
