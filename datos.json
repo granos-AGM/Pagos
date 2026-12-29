@@ -7974,6 +7974,29 @@
       "observaciones": "",
       "estado": "pendiente",
       "horaCarga": "08:32 a.m."
+    },
+    {
+      "id": "1798544344895",
+      "remitente": "Alex",
+      "fecha": "2026-12-29",
+      "items": [
+        {
+          "detalle": "LOGISTICA TRANLEB S.A.S",
+          "monto": "1.300.000",
+          "formas": [
+            "Cheque Físico"
+          ],
+          "plazo": "30 FF - 107",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "08:39 a.m."
     }
   ],
   "remitentesLista": [
