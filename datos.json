@@ -8147,6 +8147,29 @@
       "estado": "gestionado",
       "horaCarga": "09:43",
       "fechaGestionadoIso": "2026-12-29T13:02:55.127Z"
+    },
+    {
+      "id": "1798549729862",
+      "remitente": "Maria Luz",
+      "fecha": "2026-12-29",
+      "items": [
+        {
+          "detalle": "NEW TIME",
+          "monto": "70.000",
+          "formas": [
+            "Transferencia / CBU"
+          ],
+          "plazo": "",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": "NEWTIMESRL.GALICIA"
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "10:08"
     }
   ],
   "remitentesLista": [
