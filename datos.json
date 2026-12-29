@@ -7997,6 +7997,29 @@
       "observaciones": "",
       "estado": "pendiente",
       "horaCarga": "08:39 a.m."
+    },
+    {
+      "id": "1798545512451",
+      "remitente": "Alex",
+      "fecha": "2026-12-29",
+      "items": [
+        {
+          "detalle": "NATALE SUSANA INES",
+          "monto": "2.909.000",
+          "formas": [
+            "Cheque Físico"
+          ],
+          "plazo": "30 FF - 107",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": "ESTE PAGO VA A VILLA MARIA"
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "08:58 a.m."
     }
   ],
   "remitentesLista": [
