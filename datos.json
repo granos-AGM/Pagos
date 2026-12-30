@@ -8197,8 +8197,9 @@
         }
       ],
       "observaciones": "",
-      "estado": "pendiente",
-      "horaCarga": "12:08 p.m."
+      "estado": "gestionado",
+      "horaCarga": "12:08 p.m.",
+      "fechaGestionadoIso": "2026-12-30T13:20:18.858Z"
     },
     {
       "id": "1798557943119",
@@ -8221,8 +8222,9 @@
         }
       ],
       "observaciones": "",
-      "estado": "pendiente",
-      "horaCarga": "12:25 p.m."
+      "estado": "gestionado",
+      "horaCarga": "12:25 p.m.",
+      "fechaGestionadoIso": "2026-12-30T13:20:17.180Z"
     }
   ],
   "remitentesLista": [
