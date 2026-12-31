@@ -8945,6 +8945,27 @@
       "observaciones": "",
       "estado": "pendiente",
       "horaCarga": "11:06 a.m."
+    },
+    {
+      "id": "1798729478318",
+      "remitente": "Santiago",
+      "fecha": "2026-12-31",
+      "items": [
+        {
+          "detalle": "SOCIEDAD DE ACOPIADORES DE GRANOS - FA 15-36543 / FA 15-36540",
+          "monto": "",
+          "formas": [],
+          "plazo": "",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "12:04"
     }
   ],
   "remitentesLista": [
