@@ -8777,30 +8777,6 @@
       "observaciones": "",
       "estado": "pendiente",
       "horaCarga": "08:55"
-    },
-    {
-      "id": "1798718208226",
-      "remitente": "Alex",
-      "fecha": "2026-12-31",
-      "items": [
-        {
-          "detalle": "Horizonte Logistica",
-          "monto": "5.500.000",
-          "formas": [
-            "E-Cheque",
-            "Cheque Físico"
-          ],
-          "plazo": "A",
-          "cbu": "",
-          "vepPagador": "",
-          "vepContribuyente": "",
-          "linkPago": "",
-          "obsItem": ""
-        }
-      ],
-      "observaciones": "",
-      "estado": "pendiente",
-      "horaCarga": "08:56 a.m."
     }
   ],
   "remitentesLista": [
