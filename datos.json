@@ -8318,6 +8318,29 @@
       "observaciones": "",
       "estado": "pendiente",
       "horaCarga": "08:37 a.m."
+    },
+    {
+      "id": "1798717088588",
+      "remitente": "Tomás",
+      "fecha": "2026-12-31",
+      "items": [
+        {
+          "detalle": "LIBERZI - FACTURA 11521",
+          "monto": "",
+          "formas": [
+            "E-Cheque"
+          ],
+          "plazo": "30-60 DIAS FF",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "08:38 a.m."
     }
   ],
   "remitentesLista": [
