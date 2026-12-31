@@ -8860,6 +8860,29 @@
       "observaciones": "",
       "estado": "pendiente",
       "horaCarga": "09:46"
+    },
+    {
+      "id": "1798721281420",
+      "remitente": "Maria Luz",
+      "fecha": "2026-12-31",
+      "items": [
+        {
+          "detalle": "DISTRIBUIDORA MASSO",
+          "monto": "202.000",
+          "formas": [
+            "Transferencia / CBU"
+          ],
+          "plazo": "",
+          "cbu": "distri.cafe.cordoba",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "09:48"
     }
   ],
   "remitentesLista": [
