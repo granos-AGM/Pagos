@@ -8364,6 +8364,29 @@
       "observaciones": "",
       "estado": "pendiente",
       "horaCarga": "08:38 a.m."
+    },
+    {
+      "id": "1798717175010",
+      "remitente": "Tomás",
+      "fecha": "2026-12-31",
+      "items": [
+        {
+          "detalle": "HIDROCENTRO - FACTURA 10560",
+          "monto": "",
+          "formas": [
+            "Transferencia / CBU"
+          ],
+          "plazo": "",
+          "cbu": "CORDON.MUSICO.PALOMA",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "08:39 a.m."
     }
   ],
   "remitentesLista": [
