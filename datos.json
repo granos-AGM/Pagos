@@ -8617,6 +8617,29 @@
       "observaciones": "",
       "estado": "pendiente",
       "horaCarga": "08:49 a.m."
+    },
+    {
+      "id": "1798717807933",
+      "remitente": "Tomás",
+      "fecha": "2026-12-31",
+      "items": [
+        {
+          "detalle": "Pilca  - N° Factura: 03-1463",
+          "monto": "",
+          "formas": [
+            "E-Cheque"
+          ],
+          "plazo": "30 DIAS FF",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": "Fecha Factura: 18-12-2026"
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "08:50 a.m."
     }
   ],
   "remitentesLista": [
