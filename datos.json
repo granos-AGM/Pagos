@@ -8525,6 +8525,29 @@
       "observaciones": "",
       "estado": "pendiente",
       "horaCarga": "08:41 a.m."
+    },
+    {
+      "id": "1798717336843",
+      "remitente": "Tomás",
+      "fecha": "2026-12-31",
+      "items": [
+        {
+          "detalle": "FOODS MENTOR",
+          "monto": "",
+          "formas": [
+            "E-Cheque"
+          ],
+          "plazo": "MISMA FORMA DE LA ULTIMA VEZ",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "08:42 a.m."
     }
   ],
   "remitentesLista": [
