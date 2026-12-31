@@ -8754,6 +8754,29 @@
       "observaciones": "",
       "estado": "pendiente",
       "horaCarga": "08:52 a.m."
+    },
+    {
+      "id": "1798718118253",
+      "remitente": "Santiago",
+      "fecha": "2026-12-31",
+      "items": [
+        {
+          "detalle": "COLCAR / FA 23-8421",
+          "monto": "",
+          "formas": [
+            "Transferencia / CBU"
+          ],
+          "plazo": "",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "08:55"
     }
   ],
   "remitentesLista": [
