@@ -8502,6 +8502,29 @@
       "observaciones": "",
       "estado": "pendiente",
       "horaCarga": "08:41 a.m."
+    },
+    {
+      "id": "1798717319205",
+      "remitente": "Tomás",
+      "fecha": "2026-12-31",
+      "items": [
+        {
+          "detalle": "DEYAPPA",
+          "monto": "",
+          "formas": [
+            "Transferencia / CBU"
+          ],
+          "plazo": "",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "08:41 a.m."
     }
   ],
   "remitentesLista": [
