@@ -8479,6 +8479,29 @@
       "observaciones": "",
       "estado": "pendiente",
       "horaCarga": "08:40 a.m."
+    },
+    {
+      "id": "1798717304951",
+      "remitente": "Tomás",
+      "fecha": "2026-12-31",
+      "items": [
+        {
+          "detalle": "ALMEIDA MARTINEZ OCTAVIO - FACTURA 590",
+          "monto": "",
+          "formas": [
+            "Transferencia / CBU"
+          ],
+          "plazo": "",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": "Titular: I. LUCIANA MARTINEZ / Co Titular OCTAVIO ALMEIDA MARTINEZ - CUIT/CUIL: 20-42641631-0  Banco: Santander  - Sucursal: 216 - VILLA BELGRANO - Cuenta única: 216-037689/1  CBU: 0720216488000003768918  Alias: marcas.patentes.2025"
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "08:41 a.m."
     }
   ],
   "remitentesLista": [
