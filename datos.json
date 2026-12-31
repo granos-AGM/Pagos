@@ -8226,6 +8226,29 @@
       "estado": "gestionado",
       "horaCarga": "12:25 p.m.",
       "fechaGestionadoIso": "2026-12-30T13:20:20.344Z"
+    },
+    {
+      "id": "1798717023104",
+      "remitente": "Tomás",
+      "fecha": "2026-12-31",
+      "items": [
+        {
+          "detalle": "VIDEOJET",
+          "monto": "",
+          "formas": [
+            "E-Cheque"
+          ],
+          "plazo": "PROPIO 60 DIAS FF",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "08:37 a.m."
     }
   ],
   "remitentesLista": [
