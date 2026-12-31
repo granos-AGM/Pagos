@@ -8922,6 +8922,29 @@
       "estado": "gestionado",
       "horaCarga": "09:50",
       "fechaGestionadoIso": "2026-12-31T13:25:16.108Z"
+    },
+    {
+      "id": "1798726001547",
+      "remitente": "Alex",
+      "fecha": "2026-12-31",
+      "items": [
+        {
+          "detalle": "TRANSPORTE PRINCE",
+          "monto": "3.025.000",
+          "formas": [
+            "E-Cheque"
+          ],
+          "plazo": "30 FF - A",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": "EL PAGO PARA EL JUEVES 7/1/2027"
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "11:06 a.m."
     }
   ],
   "remitentesLista": [
