@@ -8548,6 +8548,29 @@
       "observaciones": "",
       "estado": "pendiente",
       "horaCarga": "08:42 a.m."
+    },
+    {
+      "id": "1798717353753",
+      "remitente": "Tomás",
+      "fecha": "2026-12-31",
+      "items": [
+        {
+          "detalle": "CARAES",
+          "monto": "",
+          "formas": [
+            "E-Cheque"
+          ],
+          "plazo": "LOS SALDOS MAS VIEJOS",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "08:42 a.m."
     }
   ],
   "remitentesLista": [
