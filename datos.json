@@ -8663,6 +8663,29 @@
       "observaciones": "",
       "estado": "pendiente",
       "horaCarga": "08:50 a.m."
+    },
+    {
+      "id": "1798717833741",
+      "remitente": "Tomás",
+      "fecha": "2026-12-31",
+      "items": [
+        {
+          "detalle": "Ferrocons -  N° Factura: 60 - 75085",
+          "monto": "",
+          "formas": [
+            "E-Cheque"
+          ],
+          "plazo": "30 DIAS",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "08:50 a.m."
     }
   ],
   "remitentesLista": [
