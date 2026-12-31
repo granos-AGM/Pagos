@@ -8456,6 +8456,29 @@
       "observaciones": "",
       "estado": "pendiente",
       "horaCarga": "08:40 a.m."
+    },
+    {
+      "id": "1798717234634",
+      "remitente": "Tomás",
+      "fecha": "2026-12-31",
+      "items": [
+        {
+          "detalle": "OVNISA",
+          "monto": "",
+          "formas": [
+            "E-Cheque"
+          ],
+          "plazo": "30 DIAS FF",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "08:40 a.m."
     }
   ],
   "remitentesLista": [
