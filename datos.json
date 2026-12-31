@@ -8836,6 +8836,29 @@
       "estado": "gestionado",
       "horaCarga": "08:57 a.m.",
       "fechaGestionadoIso": "2026-12-31T12:07:53.338Z"
+    },
+    {
+      "id": "1798721179685",
+      "remitente": "Maria Luz",
+      "fecha": "2026-12-31",
+      "items": [
+        {
+          "detalle": "SANCHEZ MAURICIO EDUARDO",
+          "monto": "39.298",
+          "formas": [
+            "Transferencia / CBU"
+          ],
+          "plazo": "",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": "LIBRERIA.TRENTO.MAYO"
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "09:46"
     }
   ],
   "remitentesLista": [
