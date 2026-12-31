@@ -8966,6 +8966,29 @@
       "observaciones": "",
       "estado": "pendiente",
       "horaCarga": "12:04"
+    },
+    {
+      "id": "1798738170867",
+      "remitente": "Tomás",
+      "fecha": "2026-12-31",
+      "items": [
+        {
+          "detalle": "DOGLIO GABRIELA DEL VALLE",
+          "monto": "",
+          "formas": [
+            "E-Cheque"
+          ],
+          "plazo": "30-60 DIAS",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "02:29 p.m."
     }
   ],
   "remitentesLista": [
