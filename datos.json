@@ -8733,6 +8733,27 @@
       "observaciones": "",
       "estado": "pendiente",
       "horaCarga": "08:51 a.m."
+    },
+    {
+      "id": "1798717939094",
+      "remitente": "Tomás",
+      "fecha": "2026-12-31",
+      "items": [
+        {
+          "detalle": "Ceracor - N° Factura: 01- 13773",
+          "monto": "",
+          "formas": [],
+          "plazo": "",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": "Fecha Factura: 23-12-202"
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "08:52 a.m."
     }
   ],
   "remitentesLista": [
