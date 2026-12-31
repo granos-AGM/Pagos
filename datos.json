@@ -8709,6 +8709,30 @@
       "observaciones": "",
       "estado": "pendiente",
       "horaCarga": "08:50 a.m."
+    },
+    {
+      "id": "1798717891226",
+      "remitente": "Tomás",
+      "fecha": "2026-12-31",
+      "items": [
+        {
+          "detalle": "Garbini Maria Laura - N° Factura: 01 - 62",
+          "monto": "",
+          "formas": [
+            "E-Cheque",
+            "Transferencia / CBU"
+          ],
+          "plazo": "Transferencia o E-cheq a 10 dias",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": "Factura fecha: 29-12-2026"
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "08:51 a.m."
     }
   ],
   "remitentesLista": [
