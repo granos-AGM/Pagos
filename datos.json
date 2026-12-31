@@ -8883,6 +8883,29 @@
       "observaciones": "",
       "estado": "pendiente",
       "horaCarga": "09:48"
+    },
+    {
+      "id": "1798721409880",
+      "remitente": "Maria Luz",
+      "fecha": "2026-12-31",
+      "items": [
+        {
+          "detalle": "APROSS",
+          "monto": "595.800",
+          "formas": [
+            "Transferencia / CBU"
+          ],
+          "plazo": "",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "09:50"
     }
   ],
   "remitentesLista": [
