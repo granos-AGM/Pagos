@@ -8341,6 +8341,29 @@
       "observaciones": "",
       "estado": "pendiente",
       "horaCarga": "08:38 a.m."
+    },
+    {
+      "id": "1798717128059",
+      "remitente": "Tomás",
+      "fecha": "2026-12-31",
+      "items": [
+        {
+          "detalle": "AGROEMPRESA MAQUINAS AGRICOLAS - FACTURAS 69219 Y 69220",
+          "monto": "",
+          "formas": [
+            "E-Cheque"
+          ],
+          "plazo": "E-CHEQ AL 11/1/2027",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "08:38 a.m."
     }
   ],
   "remitentesLista": [
