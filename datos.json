@@ -8594,6 +8594,29 @@
       "observaciones": "",
       "estado": "pendiente",
       "horaCarga": "08:47 a.m."
+    },
+    {
+      "id": "1798717784839",
+      "remitente": "Tomás",
+      "fecha": "2026-12-31",
+      "items": [
+        {
+          "detalle": "America Construcciones   - N° Factura: 02- 1560",
+          "monto": "",
+          "formas": [
+            "Transferencia / CBU"
+          ],
+          "plazo": "",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "08:49 a.m."
     }
   ],
   "remitentesLista": [
