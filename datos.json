@@ -8295,6 +8295,29 @@
       "observaciones": "",
       "estado": "pendiente",
       "horaCarga": "08:37 a.m."
+    },
+    {
+      "id": "1798717069140",
+      "remitente": "Tomás",
+      "fecha": "2026-12-31",
+      "items": [
+        {
+          "detalle": "LOGISTICA FIRMANI - FACTURA 80",
+          "monto": "",
+          "formas": [
+            "E-Cheque"
+          ],
+          "plazo": "VENCE EL 2/1/27",
+          "cbu": "",
+          "vepPagador": "",
+          "vepContribuyente": "",
+          "linkPago": "",
+          "obsItem": ""
+        }
+      ],
+      "observaciones": "",
+      "estado": "pendiente",
+      "horaCarga": "08:37 a.m."
     }
   ],
   "remitentesLista": [
